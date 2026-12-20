@@ -1,7 +1,7 @@
 # Assignment 1 — Tasks API
 
-- Full name: YOUR FULL NAME
-- Group: YOUR GROUP
+- Full name: Batyrgali Akdana
+- Group: SE-2534
 - Last digit of student ID: 0
 - Variant: 0 (Tasks)
 
