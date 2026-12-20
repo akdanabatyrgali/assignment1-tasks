@@ -40,5 +40,3 @@ Filter: `curl 'http://localhost:3000/api/tasks?status=done'`.
 Import postman/assignment1.postman_collection.json into Postman.
 Run the requests in order from 1 to 12. The create request saves the new task ID used by PUT, PATCH, and DELETE. The collection includes four error cases and one filter request.
 
-## AI usage
-ChatGPT was used to generate an initial implementation, sample data, Postman collection, documentation, and explain the code. The student should review, run, and understand the project before submission.
