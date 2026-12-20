@@ -1,0 +1,47 @@
+[
+  {
+    "id": "dfb2ad90-c05e-4d43-b838-02133bdc338a",
+    "title": "Study Node.js",
+    "description": "Read lecture notes",
+    "status": "todo",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "954741e0-88d0-4d1f-8ced-7101c92a6d92",
+    "title": "Prepare slides",
+    "description": "Prepare presentation",
+    "status": "in-progress",
+    "dueDate": "2026-12-21",
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "bc63d899-a1c5-490b-821a-f3dcb38c9606",
+    "title": "Submit homework",
+    "description": "Upload work",
+    "status": "done",
+    "dueDate": "2026-12-22",
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "5eefe1d1-2c5b-47c0-87a0-31d74f171215",
+    "title": "Buy notebooks",
+    "description": "Go to the shop",
+    "status": "todo",
+    "dueDate": "2026-12-23",
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "b18ae0b8-70ba-4d73-b331-4ae3d69d467b",
+    "title": "Practice Postman",
+    "description": "Test API endpoints",
+    "status": "in-progress",
+    "dueDate": "2026-12-24",
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  }
+]
